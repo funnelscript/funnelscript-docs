@@ -1,0 +1,32 @@
+# OS & Editor
+.DS_Store
+__MACOSX/
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Build & Release Artifacts
+dist/
+build/
+site/
+*.zip
+*.tar.gz
+
+# Python / Node / Tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+
+# Secrets & Environment Hygiene
+.env
+.env.*
+*.pem
+*.key
+agent-kernel/env-vault/
+*worktrees/
+*.wave.*
+coordinator.*/

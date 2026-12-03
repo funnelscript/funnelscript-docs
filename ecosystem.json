@@ -1,0 +1,74 @@
+{
+  "organization": "funnelscript",
+  "organization_url": "https://github.com/funnelscript",
+  "docs_repo": "https://github.com/funnelscript/funnelscript-docs",
+  "target_version": "1.0.0",
+  "core_repositories": [
+    {
+      "name": "funnelscript",
+      "url": "https://github.com/funnelscript/funnelscript",
+      "local_sibling_path": "../funnelscript",
+      "version": "1.0.0",
+      "role": "Core Python 3.12+ compiler, .fnls AST parser/formatter, semantic linter, discrete-event World runtime, Monte Carlo simulator, Decimal double-entry MarketingLedger, convex unit-simplex OR solver, CSV calibrator, holdout backtester, live ingest, and unified studio server."
+    },
+    {
+      "name": "funnelscript-studio",
+      "url": "https://github.com/funnelscript/funnelscript-studio",
+      "local_sibling_path": "../funnelscript-studio",
+      "version": "0.1.0",
+      "role": "React 19 + TypeScript visual canvas and IDE frontend wired directly to the canonical Python runtime HTTP API."
+    },
+    {
+      "name": "fpm",
+      "url": "https://github.com/funnelscript/fpm",
+      "local_sibling_path": "../fpm",
+      "version": "0.1.0",
+      "role": "Funnel Package Manager CLI and runtime lockfile/package resolver aligned to .fnls entry points."
+    },
+    {
+      "name": "fpm-registry",
+      "url": "https://github.com/funnelscript/fpm-registry",
+      "local_sibling_path": "../fpm-registry",
+      "version": "0.1.0",
+      "role": "Official static JSON package index and tarball distribution registry for fpm."
+    },
+    {
+      "name": "funnelscript-research",
+      "url": "https://github.com/funnelscript/funnelscript-research",
+      "local_sibling_path": "../funnelscript-research-doc",
+      "version": "main",
+      "role": "Formal mathematical proofs, SciML marketing hydrodynamics monograph, holdout falsification protocols, and Architecture Decision Records (DEC-038, DEC-039)."
+    },
+    {
+      "name": "business-foundry",
+      "url": "https://github.com/funnelscript/business-foundry",
+      "local_sibling_path": "../Business-Foundry",
+      "version": "1.0.0",
+      "role": "Enterprise Operational Ontology, FastMCP governance core, strategic decision engine, VS Code extension, icon theme, and GitHub Linguist readiness."
+    },
+    {
+      "name": ".github",
+      "url": "https://github.com/funnelscript/.github",
+      "local_sibling_path": "../.github",
+      "version": "main",
+      "role": "Official GitHub organization profile and brand identity."
+    }
+  ],
+  "adjacent_repositories": [
+    {
+      "name": "pymc-marketing-mcp",
+      "url": "https://github.com/funnelscript/pymc-marketing-mcp",
+      "role": "Production MCP server for Bayesian Marketing Mix Modeling with PyMC-Marketing."
+    },
+    {
+      "name": "rem-from-funnelscript",
+      "url": "https://github.com/funnelscript/rem-from-funnelscript",
+      "role": "Go CLI, local web app, and MCP server to investigate how companies acquire customers from public evidence."
+    },
+    {
+      "name": "reddit-automation",
+      "url": "https://github.com/funnelscript/reddit-automation",
+      "role": "Fast, local-first multi-account agentic Reddit operator in Rust with MCP support."
+    }
+  ]
+}
