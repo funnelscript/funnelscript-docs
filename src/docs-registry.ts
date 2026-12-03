@@ -13,7 +13,7 @@ export interface DocSection {
 }
 
 const rawModules = import.meta.glob(
-  ["/../README.md", "/../0[1-5]-*/*.md"],
+  ["/README.md", "/0[1-5]-*/*.md"],
   { query: "?raw", import: "default", eager: true }
 ) as Record<string, string>;
 
@@ -32,7 +32,7 @@ function extractTitle(markdown: string, fallback: string): string {
 }
 
 function normalizeSlug(rawPath: string): string {
-  return rawPath.replace(/^\/\.\.\//, "").replace(/^\.\.\//, "");
+  return rawPath.replace(/^\//, "");
 }
 
 export const DOC_PAGES: DocPage[] = Object.entries(rawModules)

@@ -8,7 +8,8 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "verify": "python3 scripts/verify-docs.py"
+    "verify": "python3 scripts/verify-docs.py",
+    "test:e2e": "bunx playwright test"
   },
   "dependencies": {
     "lucide-react": "^1.16.0",
@@ -19,6 +20,7 @@
     "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/vite": "^4.1.0",
     "@types/react": "^19.0.8",
     "@types/react-dom": "^19.0.3",

@@ -74,7 +74,13 @@ export function App() {
     () => DOC_PAGES.findIndex((p) => p.slug === activeSlug),
     [activeSlug]
   );
-  const currentPage = DOC_PAGES[currentIndex] ?? DOC_PAGES[0];
+  const currentPage = DOC_PAGES[currentIndex] ?? DOC_PAGES[0] ?? {
+    slug: "README.md",
+    section: "00-overview",
+    sectionTitle: "Overview",
+    title: "Documentation",
+    content: "# Documentation\n\nNo documentation pages loaded.",
+  };
   const prevPage = currentIndex > 0 ? DOC_PAGES[currentIndex - 1] : null;
   const nextPage =
     currentIndex >= 0 && currentIndex < DOC_PAGES.length - 1

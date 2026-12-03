@@ -11,6 +11,8 @@ Thumbs.db
 dist/
 build/
 site/
+playwright-report/
+test-results/
 *.zip
 *.tar.gz
 
