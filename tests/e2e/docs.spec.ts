@@ -10,7 +10,7 @@ test.describe("FunnelScript Documentation E2E", () => {
       if (msg.type() === "error") errors.push(`console.error: ${msg.text()}`);
     });
 
-    await page.goto("/");
+    await page.goto("./");
 
     await expect(
       page.getByRole("heading", { level: 1, name: /FunnelScript documentation/i })
@@ -31,7 +31,7 @@ test.describe("FunnelScript Documentation E2E", () => {
   test("navigates via sidebar, inline relative links, and Next/Previous", async ({
     page,
   }) => {
-    await page.goto("/");
+    await page.goto("./");
 
     await page
       .getByRole("navigation", { name: "Documentation navigation" })
@@ -53,7 +53,7 @@ test.describe("FunnelScript Documentation E2E", () => {
   test("searches docs via search modal and navigates to result", async ({
     page,
   }) => {
-    await page.goto("/");
+    await page.goto("./");
 
     await page.getByRole("button", { name: /Search docs/i }).click();
     const dialog = page.getByRole("dialog", { name: "Search documentation" });
@@ -80,7 +80,7 @@ test.describe("FunnelScript Documentation E2E", () => {
     page,
   }) => {
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.goto("/");
+    await page.goto("./");
 
     const html = page.locator("html");
     const wasDark = await html.evaluate((el) => el.classList.contains("dark"));
