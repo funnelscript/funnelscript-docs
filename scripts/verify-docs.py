@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LINK_RE = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
 SKIP_PREFIXES = ("http://", "https://", "mailto:", "#")
-EXCLUDED_NAMES = {".DS_Store", "__MACOSX", "__pycache__", ".git", "dist"}
+EXCLUDED_NAMES = {".DS_Store", "__MACOSX", "__pycache__", ".git", "dist", "node_modules"}
 
 
 def iter_markdown_files(base: Path) -> list[Path]:
