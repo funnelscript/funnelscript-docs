@@ -24,6 +24,12 @@ jobs:
       - name: Verify Markdown links and package zip
         run: python3 scripts/verify-docs.py --zip dist/funnelscript-docs-v1.0.0.zip
 
+      - name: Install the documented FunnelScript release
+        run: python3 -m pip install "funnelscript==1.0.0"
+
+      - name: Compile every full FunnelScript snippet
+        run: python3 scripts/check-snippets.py
+
       - name: Install dependencies and build docs site
         run: |
           bun install --frozen-lockfile
