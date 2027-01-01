@@ -52,7 +52,7 @@ The dedicated v0.1.0 lockfile specification defines canonical JSON with `lockfil
 
 The compiler reads the resolution map and falls back to local package search paths. A bundled source example uses:
 
-```funnelscript
+```funnelscript fragment
 world SalesCapacityStressRun {
   import "leadgen/sales_capacity" as SalesCap;
 }

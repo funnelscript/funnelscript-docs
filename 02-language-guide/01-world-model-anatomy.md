@@ -49,7 +49,7 @@ The names of rules and event handlers must be unique within their owner. A rule 
 
 The v1.0.0 parser also accepts `trait` declarations and flat composition through `implements`. It explicitly rejects `extends`. The commerce traits package contains this declaration:
 
-```funnelscript
+```funnelscript fragment
 trait TimeDelayed {
   transit_delay: Duration;
   on_delay_elapsed();
@@ -58,7 +58,7 @@ trait TimeDelayed {
 
 Traits describe required fields and lifecycle handlers. The source also recognizes dimensional types and primitive fields such as `Pool` and `Metric`. The same package declares the following entity:
 
-```funnelscript
+```funnelscript fragment
 entity CustomerCohort {
   state population: Pool = 0;
   state churn_rate: float = 0.0;
@@ -72,7 +72,7 @@ Both excerpts belong inside a World. The parser additionally recognizes lifecycl
 
 The repository's `examples/phase007g_world.fnls` demonstrates named imports from a neighboring source file:
 
-```funnelscript
+```funnelscript fragment
 world Demo {
   import "./phase007g_bundle.fnls" { Counter as Balance, Visitor as Lead };
 }

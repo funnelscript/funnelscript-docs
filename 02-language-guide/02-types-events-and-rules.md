@@ -49,7 +49,7 @@ The shorthand event form `Wallet.Start@3` works for empty-payload events. Use th
 
 The rule below comes from `examples/guarded_world.fnls`:
 
-```funnelscript
+```funnelscript fragment
 rule Advance on event Tick when (value < 3) {
   transition value = value + 1;
   emit Tick after 1;
