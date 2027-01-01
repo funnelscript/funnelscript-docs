@@ -1,6 +1,6 @@
 # Install FunnelScript
 
-Install Python 3.12 or newer, Git, and [uv](https://docs.astral.sh/uv/). Use a version-pinned checkout when following the repository examples. The Python package metadata declares version `1.0.0`; the older preview badge in the upstream README is stale.
+Install Python 3.12 or newer, Git, and [uv](https://docs.astral.sh/uv/). Use a version-pinned checkout when following the repository examples. The published package is `funnelscript` `1.0.0` on PyPI, requiring Python 3.12 or newer. Publishing to PyPI does not remove the project's documented preview caveats: the README's cautions about production readiness, causal market validity and live execution still apply.
 
 ## Install from source
 
@@ -21,13 +21,22 @@ All subsequent commands that begin with `uv run funnelscript` assume this checko
 
 ## Run without a checkout
 
-`uvx` can obtain a temporary command environment directly from the Git tag. This uses the project's declared console entry point, and does not depend on a PyPI release.
+`uvx` runs the published package in a temporary environment, with nothing installed into your project:
+
+```bash
+uvx funnelscript --version
+uvx funnelscript --help
+```
+
+Both report `funnelscript 1.0.0`. Repeat the same `uvx funnelscript` prefix for commands on your own files.
+
+To pin the source tag instead of the published wheel, name the tag explicitly:
 
 ```bash
 uvx --from 'git+https://github.com/funnelscript/funnelscript@v1.0.0' funnelscript --version
 ```
 
-Repeat the same `uvx --from` prefix for commands on your own files. Prefer the checkout for examples that import repository packages. The version-pinned `uvx` invocation is derived from the verified project metadata and upstream preview installation pattern; it has not been executed during this documentation build.
+That also reports `funnelscript 1.0.0`. Prefer the checkout for examples that import repository packages: those are repository assets, not part of the published distribution.
 
 ## Use VS Code
 
@@ -37,7 +46,7 @@ To inspect the extension locally, open `editors/vscode` as a VS Code workspace a
 
 ## Install optional components
 
-The [Studio guide](../04-tooling-and-ecosystem/02-funnelscript-studio.md) covers the separate Bun frontend build. The [package guide](../04-tooling-and-ecosystem/04-packages-with-fpm.md) covers the separate `fpm` repository. Neither is needed to run the first World.
+The [Studio guide](../04-tooling-and-ecosystem/02-funnelscript-studio.md) covers the separate Bun frontend build. The [package guide](../04-tooling-and-ecosystem/04-packages-with-fpm.md) covers the separate `fnpm` package manager in the `funnelscript/fpm` repository. Neither is needed to run the first World.
 
 ## Troubleshooting
 
@@ -46,7 +55,7 @@ The [Studio guide](../04-tooling-and-ecosystem/02-funnelscript-studio.md) covers
 | `uv` is unavailable | Install it using its official instructions and verify it is on your PATH |
 | Wrong FunnelScript version | Check `git describe --tags --exact-match` in the checkout and use `uv run funnelscript --version` |
 | Example file not found | Run from the core repository root or use an absolute file path |
-| Package resolution fails | Use a source checkout or install dependencies through `fpm` |
+| Package resolution fails | Use a source checkout or install dependencies through `fnpm` |
 | Studio has no UI | Build the separate frontend and supply `--studio-dir` if discovery fails |
 
 ## Source references
